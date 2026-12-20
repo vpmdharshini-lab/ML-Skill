@@ -1,0 +1,33 @@
+# Customer Churn Prediction using Logistic Regression
+
+## Objective
+To predict whether a customer will leave or continue using a company's services using Logistic Regression.
+
+## Dataset
+Telco Customer Churn Dataset.
+
+## Technologies Used
+- Python
+- Pandas
+- Scikit-learn
+- Jupyter Notebook
+
+## Tasks Performed
+1. Loaded the customer churn dataset.
+2. Displayed the first five records.
+3. Selected input features.
+4. Selected Churn as the target variable.
+5. Handled missing values and converted categorical data into numerical values.
+6. Split the dataset into 80% training and 20% testing data.
+7. Trained a Logistic Regression model.
+8. Predicted customer churn values.
+9. Calculated model accuracy.
+
+## Expected Output
+- First five dataset records.
+- Preprocessed dataset.
+- Predicted churn values (Yes/No).
+- Model accuracy.
+
+## Conclusion
+Successfully implemented a Logistic Regression model to predict customer churn using Python.
